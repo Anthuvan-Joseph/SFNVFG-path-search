@@ -1,0 +1,1 @@
+{"0.6": {"infeasible_pairs": 414, "false_accept": {"FSG": 0, "FNVFG": 0, "IVFSG(0)": 0, "IVFSG(0.5)": 0, "IVFSG(1)": 0}}, "0.7": {"infeasible_pairs": 975, "false_accept": {"FSG": 0, "FNVFG": 0, "IVFSG(0)": 0, "IVFSG(0.5)": 0, "IVFSG(1)": 0}}}
