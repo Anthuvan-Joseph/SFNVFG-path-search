@@ -4,7 +4,7 @@ Code and data for "Graded Parameter Support and Exact Path Search in Soft Fuzzy 
 
 **Authors:** Vidya M, V. Jude Annie Cynthia, Anthuvan Joseph Benjamin
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25349578.svg)](https://doi.org/10.5281/zenodo.25349578)
 
 ## Contents
 
@@ -107,5 +107,5 @@ If you use this code, please cite the article and the archived version:
 ```
 Vidya M, V. Jude Annie Cynthia, Anthuvan Joseph Benjamin. Code and data for: Graded Parameter Support
 and Exact Path Search in Soft Fuzzy Number-Valued Fuzzy Graphs with Application to Transmission
-Networks. Zenodo, 2026. https://doi.org/10.5281/zenodo.XXXXXXX
+Networks. Zenodo, 2026. https://doi.org/10.5281/zenodo.25349578
 ```
